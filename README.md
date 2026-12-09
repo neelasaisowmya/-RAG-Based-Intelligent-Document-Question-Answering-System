@@ -3,7 +3,7 @@
 1. Project Overview
 This project demonstrates the implementation of a Retrieval-Augmented Generation (RAG) system using LangChain. It combines document retrieval with Large Language Models (LLMs) to generate context-aware and relevant responses to user queries.
 
-The system processes text documents, divides them into smaller chunks, converts the chunks into vector embeddings, and stores them in a FAISS vector database. When a user submits a query, the retriever identifies relevant document chunks and provides them as context to the LLM to generate an accurate response.
+  The system processes text documents, divides them into smaller chunks, converts the chunks into vector embeddings, and stores them in a FAISS vector database. When a user submits a query, the retriever identifies relevant document chunks and provides them as context to the LLM to generate an accurate response.
 
 2. Problem Statement
 Large Language Models can sometimes generate inaccurate, irrelevant, or fabricated information, commonly known as hallucinations. They may also lack access to specific information contained in external documents or domain-specific knowledge sources.
@@ -13,16 +13,16 @@ There is a need for a system that can retrieve relevant information from a given
 This project addresses this problem by implementing a Retrieval-Augmented Generation (RAG) pipeline that connects document retrieval with LLM-based question answering.
 
 3. Project Objectives
-To understand and implement the Retrieval-Augmented Generation (RAG) architecture.
-To load and process external text documents using LangChain document loaders.
-To divide large documents into smaller, manageable chunks using Recursive Character Text Splitter.
-To generate semantic vector embeddings using the Hugging Face Sentence Transformers model.
-To store document embeddings in a FAISS vector database for efficient similarity-based retrieval.
-To retrieve relevant document chunks based on user queries.
-To design prompt templates that provide retrieved context to the LLM.
-To integrate Groq-hosted LLMs for generating context-aware responses.
-To reduce hallucinations by instructing the model to answer only from the retrieved context.
-To build an end-to-end question-answering pipeline using LangChain.
+- To understand and implement the Retrieval-Augmented Generation (RAG) architecture.
+- To load and process external text documents using LangChain document loaders.
+- To divide large documents into smaller, manageable chunks using Recursive Character Text Splitter.
+- To generate semantic vector embeddings using the Hugging Face Sentence Transformers model.-
+- To store document embeddings in a FAISS vector database for efficient similarity-based retrieval.
+- To retrieve relevant document chunks based on user queries.
+- To design prompt templates that provide retrieved context to the LLM.
+- To integrate Groq-hosted LLMs for generating context-aware responses.
+- To reduce hallucinations by instructing the model to answer only from the retrieved context.
+- To build an end-to-end question-answering pipeline using LangChain.
 4. Technologies and Tools Used
 Programming Language: Python
 Framework: LangChain
@@ -85,7 +85,8 @@ Compare different embedding models.
 Explore alternative vector databases such as ChromaDB.
 Develop a Streamlit-based interactive interface.
 Evaluate retrieval quality and answer accuracy using suitable evaluation metrics.
-9. Conclusion
+
+10. Conclusion
 This project provides a practical implementation of Retrieval-Augmented Generation using LangChain. It demonstrates the integration of document processing, text embeddings, vector search, prompt engineering, and Large Language Models into a unified question-answering pipeline.
 
 The implementation establishes a foundation for building more advanced document-based conversational AI applications.
